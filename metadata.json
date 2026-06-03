@@ -1,0 +1,6 @@
+{
+  "name": "Remake Studio",
+  "description": "Save shared YouTube videos, parse thumbnails and metadata, group into custom folders, sync to Firebase without auth, and organize your content remake pipeline through Selected, Planned, Recorded, Edited, and Published states.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
