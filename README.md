@@ -1,21 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🎬 Remake Studio — Video Automation & Content Production Tool
 
-# Run and deploy your AI Studio app
+[![Platform](https://img.shields.io/badge/Platform-Android_Native-3DDC84?style=for-the-badge&logo=android)](https://developer.android.com/)
+[![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
+[![Video Engine](https://img.shields.io/badge/Engine-MediaCodec_|_ExoPlayer-FF6F00?style=for-the-badge)](https://developer.android.com/guide/topics/media)
 
-This contains everything you need to run your app locally.
+An automated video production and content remodeling tool designed for digital creators to streamline video editing, subtitle generation, and video transformations.
 
-View your app in AI Studio: https://ai.studio/apps/f6cfab50-0754-42e1-ab9e-f83a3f3058bd
+---
 
-## Run Locally
+## 🚀 Setup & Build
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+```bash
+git clone https://github.com/morshedkoli/remake-studio.git
+cd remake-studio
+./gradlew assembleDebug
+```
 
+---
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+## 📄 License
+
+Distributed under the [MIT License](LICENSE).
